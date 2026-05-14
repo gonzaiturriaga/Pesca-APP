@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Pesca Dulce Chile",
+    "slug": "pesca-dulce-chile",
+    "scheme": "pescadulce",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#eef5f9"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "cl.pescadulce.app"
+    },
+    "android": {
+      "package": "cl.pescadulce.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#083159"
+      }
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

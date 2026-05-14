@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary web preview files used during local review, not part of the mobile app.
+preview/
+index.html
+vite.config.mjs
+
+# Previous web/Next reference app; keep local, do not publish as the mobile app.
+legacy/
